@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@complycube/api": "^1.1.9",
+    "@complycube/api": "^1.1.14",
     "@reduxjs/toolkit": "^1.9.7",
     "@web5/api": "^0.8.2",
     "crypto-browserify": "^3.12.0",
